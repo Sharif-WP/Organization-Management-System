@@ -1,0 +1,371 @@
+{
+  "organization_chart": {
+    "name": "Sarah Chen",
+    "role": "CEO",
+    "department": "Executive",
+    "team_size": 3,
+    "subordinates": [
+      {
+        "name": "Michael Rodriguez",
+        "role": "CTO",
+        "department": "Technology",
+        "team_size": 2,
+        "subordinates": [
+          {
+            "name": "Alex Thompson",
+            "role": "Engineering Manager",
+            "department": "Technology",
+            "team_size": 13,
+            "subordinates": [
+              {
+                "name": "James Wilson",
+                "role": "Senior Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Lisa Zhang",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_12",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_15",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_18",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_21",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_24",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_27",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_30",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_33",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_36",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_39",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              },
+              {
+                "name": "Employee_42",
+                "role": "Developer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              }
+            ]
+          },
+          {
+            "name": "Maria Garcia",
+            "role": "DevOps Manager",
+            "department": "Technology",
+            "team_size": 1,
+            "subordinates": [
+              {
+                "name": "Robert Brown",
+                "role": "DevOps Engineer",
+                "department": "Technology",
+                "team_size": 0,
+                "subordinates": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jessica Wong",
+        "role": "HR Director",
+        "department": "Human Resources",
+        "team_size": 12,
+        "subordinates": [
+          {
+            "name": "Employee_10",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_13",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_16",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_19",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_22",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_25",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_28",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_31",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_34",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_37",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_40",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_43",
+            "role": "HR Specialist",
+            "department": "HR",
+            "team_size": 0,
+            "subordinates": []
+          }
+        ]
+      },
+      {
+        "name": "David Kim",
+        "role": "Finance Director",
+        "department": "Finance",
+        "team_size": 12,
+        "subordinates": [
+          {
+            "name": "Employee_11",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_14",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_17",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_20",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_23",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_26",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_29",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_32",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_35",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_38",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_41",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          },
+          {
+            "name": "Employee_44",
+            "role": "Financial Analyst",
+            "department": "Finance",
+            "team_size": 0,
+            "subordinates": []
+          }
+        ]
+      }
+    ]
+  },
+  "department_stats": {
+    "Technology": {
+      "department": "Technology",
+      "total_employees": 17,
+      "total_salary_budget": 2052000,
+      "average_salary": 120705.88235294117,
+      "managers_count": 2,
+      "manager_names": [
+        "Alex Thompson",
+        "Maria Garcia"
+      ]
+    },
+    "Human Resources": {
+      "department": "Human Resources",
+      "total_employees": 1,
+      "total_salary_budget": 180000,
+      "average_salary": 180000.0,
+      "managers_count": 1,
+      "manager_names": [
+        "Jessica Wong"
+      ]
+    },
+    "Executive": {
+      "department": "Executive",
+      "total_employees": 1,
+      "total_salary_budget": 250000,
+      "average_salary": 250000.0,
+      "managers_count": 0,
+      "manager_names": []
+    },
+    "HR": {
+      "department": "HR",
+      "total_employees": 12,
+      "total_salary_budget": 1278000,
+      "average_salary": 106500.0,
+      "managers_count": 0,
+      "manager_names": []
+    },
+    "Finance": {
+      "department": "Finance",
+      "total_employees": 13,
+      "total_salary_budget": 1480000,
+      "average_salary": 113846.15384615384,
+      "managers_count": 1,
+      "manager_names": [
+        "David Kim"
+      ]
+    }
+  },
+  "bottlenecks": [
+    "Jessica Wong (HR Director) - Human Resources",
+    "David Kim (Finance Director) - Finance",
+    "Alex Thompson (Engineering Manager) - Technology"
+  ],
+  "total_employees": 44
+}
